@@ -1,0 +1,13 @@
+{
+  "name": "m_o",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Major Oak",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

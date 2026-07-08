@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>$OAK — The Major Oak</title>
+  <meta name="description" content="$OAK — The Major Oak. Robin Hood's outlaw vault on-chain. Sherwood banker energy. No king. No sheriff." />
+  <meta property="og:title" content="$OAK — The Major Oak" />
+  <meta property="og:description" content="The outlaw vault rooted on-chain. Robin Hood's hiding spot became the forest bank." />
+  <meta property="og:image" content="/assets/major-oak-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <canvas id="leafCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="$OAK Home">
+      <span class="brand-orb"><img src="/assets/chain-mark.png" alt="" /></span>
+      <span>$OAK</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#lore">Lore</a>
+      <a href="#vault">Vault</a>
+      <a href="#chain">Chain</a>
+      <a href="#memes">Memes</a>
+      <a href="https://x.com/THE_MAJOR_OAK" target="_blank" rel="noopener">X</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="$OAK hero section">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-rings" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="kicker reveal">SHERWOOD BANKER VIBE • $OAK • THE OUTLAW VAULT</p>
+        <h1 class="glitch reveal" data-text="THE MAJOR OAK">THE MAJOR OAK</h1>
+        <p class="subtitle reveal">
+          Robin Hood's hiding spot became the first outlaw bank. No king. No sheriff. Just roots, rebels, and green candles on-chain.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn primary magnetic" href="https://x.com/THE_MAJOR_OAK" target="_blank" rel="noopener">Enter Sherwood</a>
+          <a class="btn ghost magnetic" href="#lore">Read Lore</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal" aria-label="Token emblem">
+        <div class="card-holo"></div>
+        <img class="tree-mark" src="/assets/oak-blackmark.png" alt="$OAK tree emblem" />
+        <div class="ticker-pill">
+          <span>$OAK</span><span>OUTLAW VAULT</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Scrolling slogan">
+      <div class="marquee-track">
+        <span>NO KING</span><span>NO SHERIFF</span><span>ROOTED IN LEGEND</span><span>BUILT FOR THE PEOPLE</span><span>GREEN CANDLES</span><span>THE FOREST REMEMBERS</span><span>ROBIN HOOD'S VAULT</span>
+        <span>NO KING</span><span>NO SHERIFF</span><span>ROOTED IN LEGEND</span><span>BUILT FOR THE PEOPLE</span><span>GREEN CANDLES</span><span>THE FOREST REMEMBERS</span><span>ROBIN HOOD'S VAULT</span>
+      </div>
+    </section>
+
+    <section id="lore" class="section lore-section">
+      <div class="section-label reveal">01 / DEEP LORE</div>
+      <div class="lore-wrap">
+        <article class="glass lore-text reveal">
+          <h2>The outlaw vault was never dead.</h2>
+          <p>
+            For over 1,000 years, the Major Oak stood in Sherwood Forest — the hollow trunk where Robin Hood hid from the Sheriff of Nottingham. Not a cave. Not a castle. A living vault in plain sight, where the crown's taxmen could never reach the people's gold.
+          </p>
+          <p>
+            The tree was never just wood. It was the first hideout. The first rebel bank. The first place where wealth moved without permission from kings, sheriffs, or gatekeepers. Robin didn't rob the poor — he routed value back through the forest.
+          </p>
+          <p>
+            $OAK is that same energy on-chain: Sherwood banker lore for degens who remember the hollow trunk was always a vault. The oak went silent. The roots went deeper. The forest bank reopened.
+          </p>
+          <div class="lore-stats">
+            <div><strong>1000Y</strong><span>ancient roots</span></div>
+            <div><strong>$OAK</strong><span>forest money</span></div>
+            <div><strong>0</strong><span>kings allowed</span></div>
+          </div>
+        </article>
+
+        <aside class="terminal reveal" aria-label="Terminal lore animation">
+          <div class="terminal-top"><i></i><i></i><i></i><span>root@major-oak</span></div>
+          <pre id="terminalText"></pre>
+        </aside>
+      </div>
+    </section>
+
+    <section id="chain" class="section chain-section">
+      <div class="section-label reveal">02 / SHERWOOD CHAIN LORE</div>
+      <div class="chain-grid">
+        <article class="chain-card reveal">
+          <span class="chain-icon">◈</span>
+          <h3>The Hollow Trunk</h3>
+          <p>Before multisigs, there was the hollow oak. Robin's crew stashed coin where no sheriff could audit. The first cold wallet — bark on the outside, bags on the inside.</p>
+        </article>
+        <article class="chain-card reveal">
+          <span class="chain-icon">◎</span>
+          <h3>Sheriff = Centralized</h3>
+          <p>The Sheriff taxed every road. The crown seized every ledger. Sherwood was the first permissionless zone — no KYC, no king, no frozen accounts. Just the forest and the faithful.</p>
+        </article>
+        <article class="chain-card reveal">
+          <span class="chain-icon">▲</span>
+          <h3>Merry Men = Early Holders</h3>
+          <p>Every holder is a Merry Man. Every green candle is a leaf on the canopy. The bag isn't hidden anymore — it's rooted in legend and broadcast to the chain.</p>
+        </article>
+        <article class="chain-card reveal">
+          <span class="chain-icon">⬡</span>
+          <h3>$OAK = Forest Money</h3>
+          <p>Not royal money. Not sheriff money. Outlaw vault money. The Major Oak didn't die — it minted. Robin's hiding spot is now your entry point.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="vault" class="section vault-section">
+      <div class="section-label reveal">03 / THE VAULT</div>
+      <div class="vault-panel reveal">
+        <img class="vault-img" src="/assets/major-oak-banner.png" alt="$OAK Major Oak banner artwork" />
+        <div class="vault-overlay">
+          <h2>THE FOREST BANK OPENS WHEN THE PEOPLE ARRIVE.</h2>
+          <p>Rooted in legend. Built for the people. No king. No sheriff. The outlaw vault lives on-chain as $OAK.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="memes" class="section meme-section">
+      <div class="section-label reveal">04 / MEME FUEL</div>
+      <div class="meme-grid">
+        <div class="meme-card reveal"><span>01</span><h3>Rooted In Legend</h3><p>Ancient tree energy. The hollow trunk was the OG rebel bank before DeFi had a name.</p></div>
+        <div class="meme-card reveal"><span>02</span><h3>No King Mode</h3><p>Not royal money. Not sheriff money. Forest money for the Merry Men.</p></div>
+        <div class="meme-card reveal"><span>03</span><h3>Green Candle Canopy</h3><p>Every candle is a leaf. Every pump is the canopy growing. Sherwood remembers.</p></div>
+        <div class="meme-card reveal"><span>04</span><h3>The Hollow Vault</h3><p>Where Nottingham hid taxes, Sherwood hid the bag. Robin's spot. Your entry.</p></div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <img src="/assets/oak-pixel-tree.png" alt="$OAK pixel tree" />
+      <div>
+        <p class="kicker">THE FOREST REMEMBERS</p>
+        <h2>$OAK</h2>
+        <a class="btn primary magnetic" href="https://x.com/THE_MAJOR_OAK" target="_blank" rel="noopener">Follow on X</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>$OAK — The Major Oak</span>
+    <span>Robin Hood's vault. Sherwood banker lore.</span>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
